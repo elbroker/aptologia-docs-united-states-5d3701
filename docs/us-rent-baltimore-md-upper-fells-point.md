@@ -1,0 +1,13 @@
+# 13 Apartments for Rent in Upper Fell's Point, Baltimore, MD
+
+> 13 rentals in Upper Fell's Point, Baltimore, MD, from $1,295. Median rent $1,850/month. Photos, beds, size and price, updated daily.
+
+## Highlights
+
+1. 13 rentals in Upper Fell's Point, Baltimore, MD, from $1,295. Median rent $1,850/month. Photos, beds, size and price, updated daily.
+2. How much does it cost to rent in Upper Fell's Point, Baltimore, MD? There are 13 apartments in Upper Fell's Point, Baltimore, MD for rent today, houses included. The median rent is $1,850 per month; 8 in 10 are between $1,295 and $2,460.
+3. How many rentals are there in Upper Fell's Point, Baltimore, MD? 13 active listings as of December 18, 2026, without duplicates.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent/baltimore-md/upper-fells-point](https://www.aptologia.com/us/rent/baltimore-md/upper-fells-point)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
