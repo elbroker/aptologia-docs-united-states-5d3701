@@ -1,0 +1,12 @@
+# 11 1-Bedroom Apartments for Rent in Mount Hood Villages, OR Under $1,800
+
+> 1-Bedroom Apartments for Rent in Mount Hood Villages, OR Under $1,800: 11 listings, from $650. Median $1,250/mo. Prices in USD per month. Figures from…
+
+## Data summary
+
+1. How many 1-bedroom apartments for rent in Mount Hood Villages, OR under $1,800 are there? 11 active listings as of December 18, 2026, without duplicates.
+2. What is the median rent of 1-bedroom apartments for rent in Mount Hood Villages, OR under $1,800? There are 11 1-bedroom apartments for rent in Mount Hood Villages, OR under $1,800 today. The median rent is $1,250 per month; 8 in 10 are between $650 and $1,599. Per sq ft: $1.92.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent/mount-hood-villages-or/1-bedroom-under-1800](https://www.aptologia.com/us/rent/mount-hood-villages-or/1-bedroom-under-1800)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
