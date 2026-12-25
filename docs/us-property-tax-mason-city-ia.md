@@ -1,0 +1,13 @@
+# Property Taxes in Mason City, IA: $2,199 a Year (1.55%)
+
+> The typical homeowner in Mason City, IA pays $2,199 a year in property taxes, or 1.55% of the value of a typical home ($142,000). That is 29% less than the…
+
+## Key findings
+
+1. How much are property taxes in Mason City? The median is $2,199 a year, or 1.55% of the home’s value.
+2. Are property taxes high in Mason City? Owners pay 1.55% of home value, against 1.39% in Iowa and 0.94% nationwide.
+3. How much is property tax on a $300,000 house in Mason City? About $4,646 a year, or $387 a month, at a rate of 1.55%.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/property-tax/mason-city-ia](https://www.aptologia.com/us/property-tax/mason-city-ia)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
